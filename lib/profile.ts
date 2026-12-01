@@ -79,7 +79,7 @@ export const profile = {
       summary:
         "Repetitive business processes, automated with Python scripts, FastAPI services and UiPath bots.",
       flow: ["Manual process", "FastAPI service", "Python script or UiPath bot", "Finished task"],
-      result: "",
+      result: "10+ business processes automated.",
     },
     {
       slug: "voip",
@@ -89,7 +89,7 @@ export const profile = {
       summary:
         "Voice calling that runs in the browser, connected to an existing phone system, with real-time call handling.",
       flow: ["React app in the browser", "WebRTC", "FreeSWITCH", "Existing phone system"],
-      result: "",
+      result: "Used by 500+ agents.",
     },
     {
       slug: "rewards-app",
@@ -99,7 +99,7 @@ export const profile = {
       summary:
         "A mobile app with mini-games and a token-based reward system on a private blockchain network, built to drive employee engagement.",
       flow: ["Flutter app", "NestJS and Firebase", "Private blockchain", "Token rewards"],
-      result: "",
+      result: "Used by 1,000+ employees.",
     },
   ],
 
