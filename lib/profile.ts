@@ -59,7 +59,7 @@ export const profile = {
       summary:
         "A modular backend that can split cleanly into microservices. It runs in Docker containers and scales horizontally, with Redis caching and consistent API contracts.",
       flow: ["Web and mobile clients", "NestJS API", "Feature modules", "Redis cache", "PostgreSQL"],
-      result: "",
+      result: "Used by 1,000+ people.",
     },
     {
       slug: "rag-tools",
@@ -69,7 +69,7 @@ export const profile = {
       summary:
         "Internal tools that answer questions and write summaries from the company's own data. The backend finds the relevant records and documents, then the model writes an answer based on them. I also built data extraction and agents that call internal APIs, and compared models on accuracy, speed and cost before choosing one.",
       flow: ["Question", "NestJS backend", "Retrieve company records", "OpenAI or Claude", "Grounded answer"],
-      result: "",
+      result: "Used by 500+ employees.",
     },
     {
       slug: "automation",
@@ -164,7 +164,7 @@ export const profile = {
     { area: "Web", tools: ["Next.js", "React", "Tailwind CSS"] },
     { area: "Mobile", tools: ["React Native", "Flutter", "Dart", "Firebase"] },
     { area: "Data", tools: ["PostgreSQL", "MongoDB", "Redis"] },
-    { area: "Cloud and DevOps", tools: ["AWS", "Google Cloud", "Docker", "CI/CD with GitHub Actions"] },
+    { area: "Cloud and DevOps", tools: ["AWS (EC2, S3, RDS, Lambda)", "Google Cloud", "Docker and Docker Compose", "Kubernetes", "Nginx", "CI/CD with GitHub Actions"] },
     { area: "Also", tools: ["WebRTC and FreeSWITCH (VoIP)", "Blockchain", "RPA (UiPath)"] },
   ],
 
