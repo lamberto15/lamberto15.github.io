@@ -85,10 +85,10 @@ export const profile = {
       slug: "voip",
       short: "VoIP calling",
       name: "Browser-based VoIP calling",
-      stack: ["FreeSWITCH", "WebRTC", "NestJS", "React"],
+      stack: ["VICIdial", "Asterisk", "WebRTC", "NestJS", "React"],
       summary:
-        "Voice calling that runs in the browser, connected to an existing phone system, with real-time call handling.",
-      flow: ["React app in the browser", "WebRTC", "FreeSWITCH", "Existing phone system"],
+        "Voice calling that runs in the browser, connected to the company's VICIdial call center (built on Asterisk), with real-time call handling.",
+      flow: ["React app in the browser", "WebRTC", "Asterisk", "VICIdial call center"],
       result: "Used by 500+ agents.",
     },
     {
@@ -165,7 +165,7 @@ export const profile = {
     { area: "Mobile", tools: ["React Native", "Flutter", "Dart", "Firebase"] },
     { area: "Data", tools: ["PostgreSQL", "MongoDB", "Redis"] },
     { area: "Cloud and DevOps", tools: ["AWS (EC2, S3, RDS, Lambda)", "Google Cloud", "Docker and Docker Compose", "Kubernetes", "Nginx", "CI/CD with GitHub Actions"] },
-    { area: "Also", tools: ["WebRTC and FreeSWITCH (VoIP)", "Blockchain", "RPA (UiPath)"] },
+    { area: "Also", tools: ["VoIP with WebRTC, VICIdial and Asterisk", "Blockchain", "RPA (UiPath)"] },
   ],
 
   aiSplit: [
